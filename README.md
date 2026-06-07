@@ -1,27 +1,26 @@
-# Vesta — Otel Yönetim Sistemi
+# Vesta PMS - Otel Yönetim Paneli
 
-Premium cyber-dark temalı otel yönetim paneli. React, Tailwind CSS ve Lucide React ile geliştirilmiştir.
+Bu proje, modern bir Otel Yönetim Paneli (PMS) arayüz çalışmasıdır. Projede temel resepsiyon ve oda yönetim süreçlerinin yanı sıra, otel sektöründeki yasal zorunluluk olan **KBS (Kimlik Bildirim Sistemi)** akışı frontend üzerinde simüle edilmiştir. 
 
-## Özellikler
+Geliştirme sürecinde kod mimarisi ve dosya düzeni için **Cursor AI** desteği kullanılmış, sektörel iş mantığı ve state yönetimi tarafımca kurgulanmıştır.
 
-- **Merkezi global state** — 20 oda tek kaynaktan yönetilir, tüm görünümler anlık güncellenir
-- **Yönetim Raporu** — Doluluk, giriş, gelir ve temizlik KPI'ları + analitik grafikler
-- **Resepsiyon** — Canlı oda matrisi, hızlı check-in / check-out
-- **Misafir Listesi** — Aranabilir CRM tablosu, fatura tahminleri (₺)
-- **KBS Veri Bildirimi** — Kimlik bildirim simülasyonu, bekleyen ve geçmiş kayıtlar
+## 🚀 Canlı Önizleme
+Projenin canlı uygulamasına buradan ulaşabilirsiniz: `[BURAYA_VERCEL_LINKINI_YAPISTIR]`
 
-## Başlangıç
+---
 
-```bash
-npm install
-npm run dev
-```
+## ⚙️ Öne Çıkan Özellikler
 
-[http://localhost:5173](http://localhost:5173) adresini açın.
+* **Canlı Oda Matrisi (Resepsiyon):** Odaların durumuna göre (Boş, Dolu, Kirli, Bakımda) dinamik olarak güncellenen canlı resepsiyon paneli.
+* **Hızlı Check-in / Check-out:** Oda durumlarını değiştiren ve merkezi durumu (global state) güncelleyen kullanıcı giriş/çıkış simülasyonu.
+* **Dinamik KBS Modülü:** Check-in yapılan misafirlerin otomatik olarak listelendiği, "KBS'ye Gönder" butonu ile asenkron yüklenme (loading) durumu yaratarak onay kodu üreten sanal entegrasyon sistemi.
+* **Merkezi Durum Yönetimi:** Dashboard, Resepsiyon ve KBS sayfalarının birbiriyle senkronize çalışmasını sağlayan React state mimarisi.
+* **Cyber-Dark Arayüz Tasarımı:** Göz yormayan, Tailwind CSS ile geliştirilmiş modern koyu gri tabanlı ve glassmorphism (buzlu cam) efektli arayüz.
 
-## Teknoloji
+---
 
-- React 19 + TypeScript
-- Vite 6
-- Tailwind CSS 4
-- Lucide React
+## 🛠️ Kullanılan Teknolojiler
+
+* **React (Vite)** - Bileşen tabanlı frontend mimarisi
+* **Tailwind CSS** - CSS framework ve responsive tasarım
+* **Lucide React** - İkon kütüphanesi
