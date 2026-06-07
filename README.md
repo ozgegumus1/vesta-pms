@@ -5,7 +5,7 @@ Bu proje, modern bir Otel Yönetim Paneli (PMS) arayüz çalışmasıdır. Proje
 Geliştirme sürecinde kod mimarisi ve dosya düzeni için **Cursor AI** desteği kullanılmış, sektörel iş mantığı ve state yönetimi tarafımca kurgulanmıştır.
 
 ## 🚀 Canlı Önizleme
-Projenin canlı uygulamasına buradan ulaşabilirsiniz: `[BURAYA_VERCEL_LINKINI_YAPISTIR]`
+Projenin canlı uygulamasına buradan ulaşabilirsiniz: [vesta-pms.vercel.app]
 
 ---
 
